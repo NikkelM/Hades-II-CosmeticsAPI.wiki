@@ -23,6 +23,6 @@ If you find that another mod has already created the default, get in contact wit
 
 | Id | CosmeticAnimationPath/TextureAnimation | Texture dimensions | Description | Added by mod(s) |
 | -- | -------------------------------------- | ------------------ | ----------- | --------------- |
-| `ModCosmetic_CrossroadsCardAltar03Float` | `Tilesets\\Crossroads\\Crossroads_CardAltar_03` | 433x468 | The floating "board" above the Altar of Ashes" | [Zagreus' Journey](https://github.com/NikkelM/Hades-II-HadesBiomes/blob/18bc143907c15569bc04f8528e30f7c2215f1385/src/Scripts/CosmeticsData.lua#L6048) |
+| `ModCosmetic_CrossroadsCardAltar03Float` | `Tilesets\\Crossroads\\Crossroads_CardAltar_03` | 433x468 | The floating "board" above the Altar of Ashes. | [Zagreus' Journey](https://github.com/NikkelM/Hades-II-HadesBiomes/blob/18bc143907c15569bc04f8528e30f7c2215f1385/src/Scripts/CosmeticsData.lua#L6048) |
 
 Note: If you need to extract base game textures, use [deppth2](https://pypi.org/project/deppth2/).
